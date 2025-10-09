@@ -15,7 +15,7 @@ If you believe you qualify, but your email is not accepted, please contact [GetT
 | Vendor | Certifications |
 |--------|---------------|
 | [AWS](https://pages.awscloud.com/aws-partnership-government-digital-services-get-tech-certified.html) | AWS Certified Cloud Practitioner |
-| [HashiCorp](https://www.hashicorp.com/campaign/24q4-emea-ukic-gds-skill-up-campaign) | Terraform & Vault Training |
+| [HashiCorp](https://livesend.ibm.com/ls/527f279d-a11e-4959-8d26-6cb5ffa1b669/MlfHBgvuoh_TOug5#/) | Terraform & Vault Training |
 | [IBM](https://livesend.ibm.com/i/V0WIDS6CLW7XFtll8MaWCjvN5___aqr7NVdOTc04PPLUSSIGNWqt34kEatTLdXgtfZoqX7PLUSSIGNfbgqlHaueW5QUQlZEfFTxIw8QTCzWkbXqIkygMKT___2apEEQUALSIGN) | IBM Cloud Advocate |
 | [Microsoft](https://www.microsoft.com/en-gb/business/get-tech-certified) | AZ-900 Microsoft Azure Fundamentals |
 | [MongoDB](https://www.mongodb.com/resources/webinars/mongodb-and-google-public-sector/get-tech-certified-with-mongodb) | • Building AI-Powered Search with MongoDB Vector Search<br>• Introduction to MongoDB: RDBMS to NoSQL<br>• Mastering Schema Design: Patterns & Anti-patterns<br>• Unlocking the Power of Aggregation |
